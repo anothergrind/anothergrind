@@ -2,7 +2,7 @@ Hi, I'm Kamsi. I'm a computer science senior at UT Dallas, graduating in May 202
 
 **Currently working on**
 
-- **Quantum software engineering research** at UT Dallas: mutation testing for quantum circuits, as part of a benchmark of quantum program bugs (private until publication)
+- **Quantum Software Engineering Research** at UT Dallas: mutation testing for quantum programs
 - [**TrackSense**](https://github.com/Sports-Analytics-Club-at-UTD/F1-Telemetry-Project): a Formula 1 app that replays real races on a track map, follows live sessions, and predicts lap times, built with the Sports Analytics Club at UTD. I set up the database, and trained and compared the lap-time models (XGBoost, LSTM, TCN, and TFT)
 
 **What I've worked on**
